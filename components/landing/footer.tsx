@@ -17,7 +17,7 @@ export function Footer() {
             </Link>
             <p className="mt-4 max-w-sm text-sm text-muted">
               AI-powered WhatsApp support that answers customer questions 24/7,
-              trained on your business knowledge in minutes.
+              grounded in your business information through retrieval (RAG).
             </p>
           </div>
 

@@ -4,18 +4,18 @@ import { Reveal } from "@/components/landing/reveal";
 const FEATURES = [
   {
     icon: Zap,
-    title: "Instant Responses",
-    desc: "Replies in under 2 seconds using RAG — no hallucinations, only answers from your knowledge base.",
+    title: "Grounded Answers",
+    desc: "Each reply is generated from the passages retrieved from your knowledge base (RAG), so answers stay tied to the information you provide.",
   },
   {
     icon: Brain,
-    title: "Trained on Your Business",
-    desc: "Upload your FAQs, product catalog, and policies. The AI learns your business in minutes.",
+    title: "Built on Your Business Information",
+    desc: "Add your FAQs, product details and policies. The assistant retrieves the most relevant passages for each question and answers from them. No model training involved.",
   },
   {
     icon: BarChart3,
-    title: "Analytics Dashboard",
-    desc: "Track conversations, popular questions, and response accuracy from a clean dashboard.",
+    title: "Admin Dashboard Preview",
+    desc: "A dashboard layout for conversations, popular questions and response metrics. The demo shows sample data.",
   },
 ];
 

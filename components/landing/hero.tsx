@@ -44,8 +44,8 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="mx-auto mt-6 max-w-xl text-balance text-lg text-muted lg:mx-0"
           >
-            AI-powered WhatsApp assistant that answers customer questions 24/7 —
-            trained on your business knowledge in minutes.
+            AI-powered WhatsApp assistant that answers customer questions 24/7,
+            grounded in your business information through retrieval (RAG).
           </motion.p>
 
           <motion.div

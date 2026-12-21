@@ -1,14 +1,14 @@
 # ⚡ QuickReply AI
 
-**Your Business, Always Online.** An AI-powered WhatsApp assistant that answers customer questions 24/7 — trained on your business knowledge in minutes. Production-ready demo built on Next.js 14, RAG with Google Gemini, and Twilio WhatsApp — featuring a live chat demo and admin analytics dashboard.
+**Your Business, Always Online.** An AI-powered WhatsApp assistant that answers customer questions 24/7, grounded in your business information through retrieval (RAG). A portfolio demo built on Next.js 14, Google Gemini and Twilio WhatsApp, with a live browser chat demo and an admin dashboard layout that shows sample data.
 
 ---
 
 ## ✨ Features
 
-- **Landing page** — funded-SaaS-grade marketing site with an animated, pixel-perfect WhatsApp chat mockup.
+- **Landing page** — marketing site with an animated WhatsApp chat mockup.
 - **Live browser demo** (`/demo`) — a WhatsApp-style chat UI that streams real AI answers. **No Twilio needed.**
-- **Admin dashboard** (`/admin`) — KPI cards, charts (Recharts), and a recent-conversations table.
+- **Admin dashboard** (`/admin`) — KPI cards, charts (Recharts), and a recent-conversations table. **All figures are hard-coded sample data, not real analytics.**
 - **Real WhatsApp mode** (`/api/webhook`) — connect a Twilio WhatsApp number for true two-way messaging.
 - **RAG pipeline** — Gemini `gemini-embedding-001` embeddings + an in-memory vector store + `gemini-2.5-flash` generation.
 

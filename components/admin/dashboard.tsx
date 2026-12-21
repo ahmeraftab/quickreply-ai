@@ -98,7 +98,7 @@ export function Dashboard({ onLogout }: { onLogout: () => void }) {
             <Activity className="h-5 w-5 text-whatsapp" />
             <span className="font-semibold">KickVault Admin</span>
             <Badge variant="green" className="ml-2">
-              Live
+              Sample data
             </Badge>
           </div>
           <button
@@ -114,7 +114,7 @@ export function Dashboard({ onLogout }: { onLogout: () => void }) {
         <div>
           <h1 className="text-2xl font-bold tracking-tight">Dashboard</h1>
           <p className="text-sm text-muted">
-            Overview of your WhatsApp support performance.
+            Sample data for demonstration. These figures are not collected from real conversations.
           </p>
         </div>
 

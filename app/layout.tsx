@@ -11,7 +11,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "QuickReply AI — Your Business, Always Online",
   description:
-    "AI-powered WhatsApp assistant that answers customer questions 24/7 — trained on your business knowledge in minutes. Live demo, no signup required.",
+    "AI-powered WhatsApp assistant that answers customer questions 24/7, grounded in your business information through retrieval (RAG). Live demo, no signup required.",
   keywords: [
     "WhatsApp AI",
     "customer support automation",
