@@ -9,7 +9,7 @@ interface SidebarProps {
 }
 
 const STATS = [
-  { icon: Clock, label: "Avg response", value: "1.1s" },
+  { icon: Clock, label: "Replies", value: "Streamed" },
   { icon: Boxes, label: "Knowledge chunks", value: "20" },
   { icon: Sparkles, label: "Model", value: "Gemini 2.5 Flash" },
 ];

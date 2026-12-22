@@ -60,6 +60,7 @@ export async function streamRagResponse(
     system,
     messages,
     temperature: 0.4,
+    maxTokens: 500,
   });
 }
 
@@ -74,6 +75,7 @@ export async function generateRagResponse(
     system,
     messages,
     temperature: 0.4,
+    maxTokens: 500,
   });
   return text.trim();
 }

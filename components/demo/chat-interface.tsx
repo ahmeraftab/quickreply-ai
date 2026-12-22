@@ -44,12 +44,16 @@ export function ChatInterface({
       role: "assistant",
       content:
         "Hey there! 👋 Welcome to KickVault Support. Ask me about our sneakers, sizing, shipping, returns, or store hours — I'm here 24/7!",
-      time: now(),
+      time: "", // filled in after mount so server and browser markup match
     },
   ]);
   const [input, setInput] = useState("");
   const [isTyping, setIsTyping] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setMessages((prev) => prev.map((m) => (m.time ? m : { ...m, time: now() })));
+  }, []);
 
   const scrollToBottom = () => {
     requestAnimationFrame(() => {
@@ -117,15 +121,17 @@ export function ChatInterface({
       }
     } catch (err) {
       setIsTyping(false);
-      const detail = err instanceof Error ? err.message : "Something went wrong";
+      const raw = err instanceof Error ? err.message : "";
+      const detail =
+        !raw || /failed to fetch|networkerror|load failed/i.test(raw)
+          ? "Could not reach the demo. Please check your connection and try again."
+          : raw;
       setMessages((prev) => [
         ...prev,
         {
           id: botId,
           role: "assistant",
-          content:
-            `⚠️ ${detail}. ` +
-            "If you're running this locally, make sure GEMINI_API_KEY is set in your environment.",
+          content: `⚠️ ${detail}`,
           time: now(),
         },
       ]);
@@ -268,6 +274,7 @@ export function ChatInterface({
           <input
             value={input}
             onChange={(e) => setInput(e.target.value)}
+            maxLength={500}
             placeholder="Type a message"
             className="flex-1 bg-transparent text-[13.5px] text-white placeholder:text-white/40 focus:outline-none"
           />
